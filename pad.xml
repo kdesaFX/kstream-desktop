@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+    <CERTIFIED>N</CERTIFIED>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>kdesaFX</Company_Name>
+    <Company_WebSite_URL>https://kdesa.stream/</Company_WebSite_URL>
+    <Contact_Info>
+      <Contact_Email>kdesabiz@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>kdesabiz@gmail.com</Support_Email>
+      <General_Email>kdesabiz@gmail.com</General_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>KStream</Program_Name>
+    <Program_Version>1.3.87</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>01</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Windows 10</Program_OS_Support>
+    <Program_Target_Platform>Windows</Program_Target_Platform>
+    <Program_Language>English</Program_Language>
+    <Program_Category_Class>Audio &amp; Multimedia::Other</Program_Category_Class>
+    <Program_System_Requirements>64-bit Windows 10 or later; internet access for online features.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>131325443</File_Size_Bytes>
+      <File_Size_K>128248</File_Size_K>
+      <File_Size_MB>125.24</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>media, movies, TV, anime, manga, desktop, Windows</Keywords>
+      <Char_Desc_45>KStream media browser for Windows</Char_Desc_45>
+      <Char_Desc_80>Browse movies, TV shows, anime and manga in KStream for Windows.</Char_Desc_80>
+      <Char_Desc_250>KStream is a free 64-bit Windows desktop app with sections for movies, TV shows, anime and manga. It includes a locally bundled interface, a system tray menu, and automatic updates. Internet access is required for streaming and other online features.</Char_Desc_250>
+      <Char_Desc_450>KStream is a free 64-bit Windows desktop app with sections for movies, TV shows, anime and manga. It includes a locally bundled interface, a system tray menu, and automatic updates. Internet access is required for streaming and other online features. The installer is distributed through the official GitHub release page, with standard installation and portable modes.</Char_Desc_450>
+      <Char_Desc_2000>KStream is a free 64-bit Windows desktop app with sections for movies, TV shows, anime and manga. It includes a locally bundled interface, a system tray menu, and automatic updates. Internet access is required for streaming and other online features. The installer is distributed through the official GitHub release page, with standard installation and portable modes.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://kdesa.stream/</Application_Info_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/kdesaFX/kstream-desktop/main/logo.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/kdesaFX/kstream-desktop/main/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/kdesaFX/kstream-desktop/releases/download/v1.3.87/kstream-Setup.exe</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Link to the official GitHub release. This metadata file does not grant permission to rehost or redistribute the installer.</Distribution_Permissions>
+  </Permissions>
+</XML_DIZ_INFO>
